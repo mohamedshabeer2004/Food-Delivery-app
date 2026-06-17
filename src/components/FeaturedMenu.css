@@ -1,0 +1,115 @@
+.menu-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+  border: 1px solid var(--color-border);
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(242, 153, 74, 0.3);
+}
+
+.menu-image-container {
+  position: relative;
+  height: 200px;
+  background-color: var(--color-background);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.menu-image {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+}
+
+.menu-card:hover .menu-image {
+  transform: scale(1.1);
+}
+
+.menu-tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  z-index: 10;
+}
+
+.favorite-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 35px;
+  height: 35px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-light);
+  box-shadow: var(--shadow-sm);
+  z-index: 10;
+  transition: var(--transition-normal);
+}
+
+.favorite-btn:hover {
+  color: #ef4444; /* red for heart */
+}
+
+.menu-content {
+  padding: 1.5rem;
+}
+
+.menu-rating {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.menu-name {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.menu-restaurant {
+  color: var(--color-text-light);
+  font-size: 0.875rem;
+}
+
+.menu-price {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.add-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-text);
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-normal);
+}
+
+.add-btn:hover {
+  background-color: var(--color-primary);
+}

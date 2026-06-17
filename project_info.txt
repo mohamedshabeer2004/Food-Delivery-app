@@ -1,0 +1,49 @@
+Project: ToleNStone – Premium Food Delivery Web App
+
+Description:
+A modern React single‑page application built with Vite. It provides a food‑ordering experience with categories, featured menu, cart, checkout flow (address → payment → order confirmation), and user authentication (login / signup). The UI follows a premium design with custom CSS, responsive layout, and smooth scroll/animation effects.
+
+Main Features:
+- Home page with categories and featured menu
+- Cart management (add, update quantity, remove)
+- Checkout flow (address, payment, confirmation)
+- Login and Signup pages with "Continue Purchase" button navigating back to home
+- Responsive design, dark‑mode ready, micro‑animations
+- SEO‑friendly (Helmet titles, meta tags)
+
+Key Libraries / Tools Used:
+- **React 19.2.6** – core UI library
+- **React‑DOM 19.2.6** – DOM rendering
+- **React Router DOM 7.17.0** – client‑side routing
+- **Vite 8.0.12** – fast development server & bundler
+- **lucide-react ^1.18.0** – icon set
+- **react-helmet-async ^3.0.0** – SEO meta handling
+- **CSS** – custom styles (index.css, component CSS files)
+- **LocalStorage** – simple user storage for signup/login
+- **Browser APIs** – window.scrollTo, history.scrollRestoration
+
+Project Structure (important folders/files):
+- `src/` – source code
+  - `components/` – UI components (Navbar, Footer, Categories, FeaturedMenu, Hero, etc.)
+  - `pages/` – route pages (Home, CartPage, CheckoutAddress, CheckoutPayment, OrderConfirmation, Login, Signup)
+  - `context/` – React context providers (CartContext, CategoryContext)
+  - `App.jsx` – application root, routing, providers
+  - `main.jsx` – ReactDOM entry point
+  - `index.css` – global styles & design tokens
+- `data/recipes.js` – sample menu data
+- `package.json` – dependencies and scripts
+
+Development Scripts (npm):
+- `npm run dev` – start Vite dev server (http://localhost:5175)
+- `npm run build` – create production bundle
+- `npm run lint` – run ESLint
+- `npm run preview` – preview production build locally
+
+The project follows modern best practices:
+- Functional components with hooks (`useState`, `useEffect`, `useContext`)
+- Context API for shared state (cart, selected category)
+- Fully responsive layout using flex/grid utilities
+- Clean separation of concerns (components vs pages)
+- SEO enhancements via `react-helmet-async`
+
+

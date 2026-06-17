@@ -1,0 +1,156 @@
+.hero {
+  padding-top: 8rem;
+  padding-bottom: 5rem;
+  overflow: hidden;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #FFF2E5;
+  color: var(--color-primary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-title {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-text);
+  letter-spacing: -1px;
+}
+
+.text-highlight {
+  color: var(--color-primary);
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  color: var(--color-text-light);
+  margin-bottom: 2.5rem;
+  max-width: 90%;
+}
+
+.hero-actions {
+  margin-bottom: 3rem;
+}
+
+.hero-social-proof p {
+  color: var(--color-text-light);
+  font-size: 0.875rem;
+}
+
+.avatars {
+  position: relative;
+  width: 100px;
+  height: 40px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid white;
+  position: absolute;
+  background-color: var(--color-border);
+  background-image: url('https://i.pravatar.cc/100?img=1');
+  background-size: cover;
+}
+
+.avatar:nth-child(2) {
+  left: 25px;
+  z-index: 1;
+  background-image: url('https://i.pravatar.cc/100?img=2');
+}
+
+.avatar:nth-child(3) {
+  left: 50px;
+  z-index: 2;
+  background-image: url('https://i.pravatar.cc/100?img=3');
+}
+
+/* Image section */
+.hero-image-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image-circle {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  background-color: rgba(242, 153, 74, 0.1);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 500px;
+  z-index: 1;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.15));
+}
+
+.floating-card {
+  position: absolute;
+  bottom: 10%;
+  left: -5%;
+  background: white;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-premium);
+  z-index: 2;
+  animation: float 3s ease-in-out infinite;
+}
+
+.floating-icon {
+  font-size: 2rem;
+  background: #FFF2E5;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.floating-title {
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.floating-subtitle {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+@media (max-width: 992px) {
+  .hero-title { font-size: 3rem; }
+  .hero-image-circle { width: 350px; height: 350px; }
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-badge { margin: 0 auto 1.5rem; }
+  .hero-description { margin: 0 auto 2.5rem; }
+  .hero-actions { justify-content: center; }
+  .hero-social-proof { justify-content: center; }
+  .floating-card { left: 10%; bottom: 0; }
+  .hero-image-circle { width: 300px; height: 300px; }
+}
